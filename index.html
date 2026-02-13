@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>Valentine ❤️</title>
+
+<style>
+
+body{
+margin:0;
+font-family:tahoma;
+background:#ffc0cb;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+overflow:hidden;
+direction:rtl;
+text-align:center;
+}
+
+.slide{
+display:none;
+width:90%;
+max-width:900px;
+background:#ffd6e7;
+padding:40px;
+border-radius:20px;
+box-shadow:0 0 20px rgba(0,0,0,0.2);
+}
+
+.active{
+display:block;
+}
+
+button{
+background:#ff4d8d;
+color:white;
+border:none;
+padding:15px 30px;
+font-size:18px;
+border-radius:12px;
+cursor:pointer;
+}
+
+.hearts{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+font-size:25px;
+}
+
+.flower{
+width:200px;
+margin:20px;
+}
+
+.flex{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:20px;
+}
+
+.textSide{
+width:35%;
+font-size:16px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<!-- اسلاید 1 -->
+<div class="slide active" id="slide1">
+<h2>💗 سلام ، ولنتاینت مبارک یکتای من 💗</h2>
+<br>
+<button onclick="nextSlide()">ورود</button>
+</div>
+
+<!-- اسلاید 2 -->
+<div class="slide" id="slide2">
+
+<div class="flex">
+
+<div class="textSide">
+
+<p>💖 نیاز به ولنتاین نیست یکتای من، هرروز من با تو ، روز عشق و شادی است.</p>
+
+<p>💖 من تورا بیشر از همه کس، دوست دارم و تورا تک و تنهای زندگی خودم میدانم،تو خانواده ی منی.</p>
+
+<p>💖 عشق زندگی من ، به یاد داشته باش که تو برای من بهترین هستی و بهترین خواهی ماند، دوستت دارم</p>
+
+</div>
+
+<div>
+<img class="flower" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Rose_bouquet.jpg/640px-Rose_bouquet.jpg">
+</div>
+
+<div class="textSide">
+
+<p>💖 عشق من به تو بی نهایت است مانند قطرات اب در اقیانوس ارام</p>
+
+<p>💖 تا ابد و بی چون و چرا عاشقتم و عاشقت میمانم</p>
+
+<p>💖 یادت بماند که در روز عشق ، دوستت دارم</p>
+
+</div>
+
+</div>
+
+<br>
+<button onclick="nextSlide()">ادامه ❤️</button>
+
+</div>
+
+<!-- اسلاید 3 -->
+<div class="slide" id="slide3">
+
+<h2>
+💗 عاشقتم یکتای من، دوستت دارم، <br><br>
+من هرروز برای تو و عاشق تو هستم 💗
+</h2>
+
+</div>
+
+
+<script>
+
+let current=1;
+
+function nextSlide(){
+document.getElementById("slide"+current).classList.remove("active");
+current++;
+document.getElementById("slide"+current).classList.add("active");
+}
+
+// قلب‌های متحرک
+const hearts=document.getElementById("hearts");
+
+setInterval(()=>{
+let heart=document.createElement("div");
+heart.innerHTML="💗";
+heart.style.position="absolute";
+heart.style.left=Math.random()*100+"%";
+heart.style.top="100%";
+heart.style.animation="float 4s linear";
+hearts.appendChild(heart);
+
+setTimeout(()=>heart.remove(),4000);
+
+},300);
+
+</script>
+
+<style>
+@keyframes float{
+from{transform:translateY(0);}
+to{transform:translateY(-120vh);}
+}
+</style>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>Valentine ❤️</title>
+
+<style>
+
+body{
+margin:0;
+font-family:tahoma;
+background:#ffc0cb;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+overflow:hidden;
+direction:rtl;
+text-align:center;
+}
+
+.slide{
+display:none;
+width:90%;
+max-width:900px;
+background:#ffd6e7;
+padding:40px;
+border-radius:20px;
+box-shadow:0 0 20px rgba(0,0,0,0.2);
+}
+
+.active{
+display:block;
+}
+
+button{
+background:#ff4d8d;
+color:white;
+border:none;
+padding:15px 30px;
+font-size:18px;
+border-radius:12px;
+cursor:pointer;
+}
+
+.hearts{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+font-size:25px;
+}
+
+.flower{
+width:200px;
+margin:20px;
+}
+
+.flex{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:20px;
+}
+
+.textSide{
+width:35%;
+font-size:16px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<!-- اسلاید 1 -->
+<div class="slide active" id="slide1">
+<h2>💗 سلام ، ولنتاینت مبارک یکتای من 💗</h2>
+<br>
+<button onclick="nextSlide()">ورود</button>
+</div>
+
+<!-- اسلاید 2 -->
+<div class="slide" id="slide2">
+
+<div class="flex">
+
+<div class="textSide">
+
+<p>💖 نیاز به ولنتاین نیست یکتای من، هرروز من با تو ، روز عشق و شادی است.</p>
+
+<p>💖 من تورا بیشر از همه کس، دوست دارم و تورا تک و تنهای زندگی خودم میدانم،تو خانواده ی منی.</p>
+
+<p>💖 عشق زندگی من ، به یاد داشته باش که تو برای من بهترین هستی و بهترین خواهی ماند، دوستت دارم</p>
+
+</div>
+
+<div>
+<img class="flower" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Rose_bouquet.jpg/640px-Rose_bouquet.jpg">
+</div>
+
+<div class="textSide">
+
+<p>💖 عشق من به تو بی نهایت است مانند قطرات اب در اقیانوس ارام</p>
+
+<p>💖 تا ابد و بی چون و چرا عاشقتم و عاشقت میمانم</p>
+
+<p>💖 یادت بماند که در روز عشق ، دوستت دارم</p>
+
+</div>
+
+</div>
+
+<br>
+<button onclick="nextSlide()">ادامه ❤️</button>
+
+</div>
+
+<!-- اسلاید 3 -->
+<div class="slide" id="slide3">
+
+<h2>
+💗 عاشقتم یکتای من، دوستت دارم، <br><br>
+من هرروز برای تو و عاشق تو هستم 💗
+</h2>
+
+</div>
+
+
+<script>
+
+let current=1;
+
+function nextSlide(){
+document.getElementById("slide"+current).classList.remove("active");
+current++;
+document.getElementById("slide"+current).classList.add("active");
+}
+
+// قلب‌های متحرک
+const hearts=document.getElementById("hearts");
+
+setInterval(()=>{
+let heart=document.createElement("div");
+heart.innerHTML="💗";
+heart.style.position="absolute";
+heart.style.left=Math.random()*100+"%";
+heart.style.top="100%";
+heart.style.animation="float 4s linear";
+hearts.appendChild(heart);
+
+setTimeout(()=>heart.remove(),4000);
+
+},300);
+
+</script>
+
+<style>
+@keyframes float{
+from{transform:translateY(0);}
+to{transform:translateY(-120vh);}
+}
+</style>
+
+</body>
+</html>
